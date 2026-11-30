@@ -1,5 +1,31 @@
 [
   {
+    "id": "1197418b-9e7f-4d2e-b9fb-72d0c6e49a91",
+    "itemId": "tirzepatide--15mg",
+    "label": "Tirzepatide 15mg",
+    "action": "remove",
+    "actionLabel": "Product removed",
+    "delta": 0,
+    "note": "Removed from active inventory and Retail",
+    "before": {
+      "product": "Tirzepatide",
+      "strength": "15mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 0,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "id": "tirzepatide--15mg",
+      "updatedAt": "2026-11-30T14:21:52.408Z",
+      "internalOnly": false
+    },
+    "after": null,
+    "timestamp": "2026-11-30T14:21:57.947Z",
+    "undoable": false,
+    "undone": false
+  },
+  {
     "id": "3b88a72b-57e2-4585-bae3-12b1e69e8178",
     "itemId": "tirzepatide--15mg",
     "label": "Tirzepatide 15mg",
@@ -34,7 +60,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:21:52.408Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -72,7 +98,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:21:48.379Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -110,7 +136,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:21:45.949Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -148,7 +174,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:21:40.463Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -186,7 +212,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:21:37.799Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -224,7 +250,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:21:34.207Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -262,7 +288,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:21:30.559Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -3688,7 +3714,7 @@
       "updatedAt": "2026-08-21T21:54:52.008Z"
     },
     "timestamp": "2026-08-21T21:54:52.008Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
