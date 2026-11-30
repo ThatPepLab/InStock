@@ -1,5 +1,43 @@
 [
   {
+    "id": "58a044b7-0068-4be9-807b-0f446cb99312",
+    "itemId": "tirzepatide--15mg",
+    "label": "Tirzepatide 15mg",
+    "action": "adjust",
+    "actionLabel": "Sold",
+    "delta": -1,
+    "note": "Sold",
+    "before": {
+      "product": "Tirzepatide",
+      "strength": "15mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 8,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "id": "tirzepatide--15mg",
+      "updatedAt": "2026-11-30T14:21:32.585Z",
+      "internalOnly": false
+    },
+    "after": {
+      "product": "Tirzepatide",
+      "strength": "15mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 7,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "id": "tirzepatide--15mg",
+      "updatedAt": "2026-11-30T14:21:34.207Z",
+      "internalOnly": false
+    },
+    "timestamp": "2026-11-30T14:21:34.207Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "7ad4bc3c-723d-4e4b-afa5-81f045b0bc93",
     "itemId": "tirzepatide--15mg",
     "label": "Tirzepatide 15mg",
