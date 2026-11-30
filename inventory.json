@@ -44,12 +44,12 @@
     "strength": "10mg",
     "sku": "",
     "category": "Weight Loss",
-    "quantity": 56,
+    "quantity": 15,
     "moreOnWay": false,
     "incomingQuantity": 0,
     "expectedArrival": "",
-    "updatedAt": "2026-11-30T14:19:56.353Z",
-    "internalOnly": false
+    "internalOnly": false,
+    "updatedAt": "2026-11-30T14:24:51.067Z"
   },
   {
     "id": "glp-3rt--20mg",
