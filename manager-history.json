@@ -1,5 +1,31 @@
 [
   {
+    "id": "2fba112c-01bf-41cc-a598-99a02bbcda90",
+    "itemId": "klow--80mg",
+    "label": "KLOW 80mg",
+    "action": "remove",
+    "actionLabel": "Product removed",
+    "delta": 0,
+    "note": "Removed from active inventory and Retail",
+    "before": {
+      "id": "klow--80mg",
+      "product": "KLOW",
+      "strength": "80mg",
+      "sku": "",
+      "category": "Recovery & Repair",
+      "quantity": 0,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "updatedAt": "2026-11-30T14:23:41.781Z"
+    },
+    "after": null,
+    "timestamp": "2026-11-30T14:23:47.295Z",
+    "undoable": false,
+    "undone": false
+  },
+  {
     "id": "e89646ef-5acd-4421-906e-33db9866a929",
     "itemId": "klow--80mg",
     "label": "KLOW 80mg",
@@ -34,7 +60,7 @@
       "updatedAt": "2026-11-30T14:23:41.781Z"
     },
     "timestamp": "2026-11-30T14:23:41.781Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -1420,7 +1446,7 @@
       "updatedAt": "2026-10-23T21:45:02.871Z"
     },
     "timestamp": "2026-10-23T21:45:02.871Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -1927,7 +1953,7 @@
       "updatedAt": "2026-10-06T19:12:07.660Z"
     },
     "timestamp": "2026-10-06T19:12:07.660Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
