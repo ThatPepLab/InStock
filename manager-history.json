@@ -1,5 +1,31 @@
 [
   {
+    "id": "c5c5aea6-4497-4a48-80b8-6b0bf09de9a3",
+    "itemId": "hgh-191aa--15iu",
+    "label": "HGH 191AA 15iu",
+    "action": "remove",
+    "actionLabel": "Product removed",
+    "delta": 0,
+    "note": "Removed from active inventory and Retail",
+    "before": {
+      "product": "HGH 191AA",
+      "strength": "15iu",
+      "sku": "",
+      "category": "Growth & Performance",
+      "quantity": 0,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "id": "hgh-191aa--15iu",
+      "updatedAt": "2026-11-30T14:24:03.438Z",
+      "internalOnly": false
+    },
+    "after": null,
+    "timestamp": "2026-11-30T14:24:05.994Z",
+    "undoable": false,
+    "undone": false
+  },
+  {
     "id": "ca30ef83-68ed-4177-b91b-9e0aa4637075",
     "itemId": "hgh-191aa--15iu",
     "label": "HGH 191AA 15iu",
@@ -34,7 +60,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:24:03.438Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -72,7 +98,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:24:00.738Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -110,7 +136,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:23:56.972Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -148,7 +174,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:23:54.427Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -1636,7 +1662,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-10-23T21:44:55.359Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -1674,7 +1700,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-10-23T21:44:51.011Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -2492,7 +2518,7 @@
       "updatedAt": "2026-10-06T17:58:01.269Z"
     },
     "timestamp": "2026-10-06T17:58:01.269Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -2528,7 +2554,7 @@
       "updatedAt": "2026-10-06T17:57:57.628Z"
     },
     "timestamp": "2026-10-06T17:57:57.628Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -3215,7 +3241,7 @@
       "updatedAt": "2026-09-14T20:19:29.579Z"
     },
     "timestamp": "2026-09-14T20:19:29.579Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -3251,7 +3277,7 @@
       "updatedAt": "2026-09-14T20:19:26.753Z"
     },
     "timestamp": "2026-09-14T20:19:26.753Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -4258,7 +4284,7 @@
       "updatedAt": "2026-09-04T17:25:41.620Z"
     },
     "timestamp": "2026-09-04T17:25:41.620Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -4474,7 +4500,7 @@
       "updatedAt": "2026-08-21T21:54:43.487Z"
     },
     "timestamp": "2026-08-21T21:54:43.487Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
