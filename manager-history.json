@@ -1,5 +1,43 @@
 [
   {
+    "id": "0b11f8a6-2309-444b-82c6-658ebf0ef1fc",
+    "itemId": "glp-3rt--30mg",
+    "label": "GLP-3RT 30mg",
+    "action": "save",
+    "actionLabel": "Product edited",
+    "delta": 0,
+    "note": "",
+    "before": {
+      "product": "GLP-3RT",
+      "strength": "30mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 0,
+      "moreOnWay": true,
+      "incomingQuantity": 50,
+      "expectedArrival": "2026-11-06",
+      "internalOnly": false,
+      "id": "glp-3rt--30mg",
+      "updatedAt": "2026-10-23T21:43:35.834Z"
+    },
+    "after": {
+      "id": "glp-3rt--30mg",
+      "product": "GLP-3RT",
+      "strength": "30mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 0,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "updatedAt": "2026-11-30T14:24:14.402Z"
+    },
+    "timestamp": "2026-11-30T14:24:14.402Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "c5c5aea6-4497-4a48-80b8-6b0bf09de9a3",
     "itemId": "hgh-191aa--15iu",
     "label": "HGH 191AA 15iu",
