@@ -65,17 +65,17 @@
     "updatedAt": "2026-10-23T21:42:48.067Z"
   },
   {
+    "id": "glp-3rt--30mg",
     "product": "GLP-3RT",
     "strength": "30mg",
     "sku": "",
     "category": "Weight Loss",
     "quantity": 0,
-    "moreOnWay": true,
-    "incomingQuantity": 50,
-    "expectedArrival": "2026-11-06",
+    "moreOnWay": false,
+    "incomingQuantity": 0,
+    "expectedArrival": "",
     "internalOnly": false,
-    "id": "glp-3rt--30mg",
-    "updatedAt": "2026-10-23T21:43:35.834Z"
+    "updatedAt": "2026-11-30T14:24:14.402Z"
   },
   {
     "product": "MOTS-C",
