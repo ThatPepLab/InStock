@@ -1,5 +1,43 @@
 [
   {
+    "id": "e89646ef-5acd-4421-906e-33db9866a929",
+    "itemId": "klow--80mg",
+    "label": "KLOW 80mg",
+    "action": "save",
+    "actionLabel": "Product edited",
+    "delta": 0,
+    "note": "",
+    "before": {
+      "id": "klow--80mg",
+      "product": "KLOW",
+      "strength": "80mg",
+      "sku": "",
+      "category": "Recovery & Repair",
+      "quantity": 0,
+      "moreOnWay": true,
+      "incomingQuantity": 10,
+      "expectedArrival": "2026-11-06",
+      "internalOnly": false,
+      "updatedAt": "2026-10-23T21:45:02.871Z"
+    },
+    "after": {
+      "id": "klow--80mg",
+      "product": "KLOW",
+      "strength": "80mg",
+      "sku": "",
+      "category": "Recovery & Repair",
+      "quantity": 0,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "updatedAt": "2026-11-30T14:23:41.781Z"
+    },
+    "timestamp": "2026-11-30T14:23:41.781Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "3b774c3e-fd9a-4d40-843b-166969359ed0",
     "itemId": "pt-141--10mg",
     "label": "PT-141 10mg",
