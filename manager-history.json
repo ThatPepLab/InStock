@@ -1,5 +1,43 @@
 [
   {
+    "id": "1c6ebec6-21f6-4dec-a553-12b3bf114b80",
+    "itemId": "glow--70mg",
+    "label": "GLOW 70mg",
+    "action": "save",
+    "actionLabel": "Product edited",
+    "delta": 5,
+    "note": "",
+    "before": {
+      "id": "glow--70mg",
+      "product": "GLOW",
+      "strength": "70mg",
+      "sku": "",
+      "category": "Recovery & Repair",
+      "quantity": 0,
+      "moreOnWay": true,
+      "incomingQuantity": 10,
+      "expectedArrival": "2026-11-06",
+      "internalOnly": false,
+      "updatedAt": "2026-10-23T21:43:59.843Z"
+    },
+    "after": {
+      "id": "glow--70mg",
+      "product": "GLOW",
+      "strength": "70mg",
+      "sku": "",
+      "category": "Recovery & Repair",
+      "quantity": 5,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "updatedAt": "2026-11-30T14:25:13.139Z"
+    },
+    "timestamp": "2026-11-30T14:25:13.139Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "f772817d-2ded-43e2-9158-d581e98dc249",
     "itemId": "glp-3rt--10mg",
     "label": "GLP-3RT 10mg",
