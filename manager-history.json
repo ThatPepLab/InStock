@@ -1,5 +1,43 @@
 [
   {
+    "id": "6f9d30a6-60df-40bb-b62c-9f66a69a2645",
+    "itemId": "hgh-191aa--15iu",
+    "label": "HGH 191AA 15iu",
+    "action": "adjust",
+    "actionLabel": "Sold",
+    "delta": -1,
+    "note": "Sold",
+    "before": {
+      "product": "HGH 191AA",
+      "strength": "15iu",
+      "sku": "",
+      "category": "Growth & Performance",
+      "quantity": 1,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "id": "hgh-191aa--15iu",
+      "updatedAt": "2026-11-30T14:23:56.972Z",
+      "internalOnly": false
+    },
+    "after": {
+      "product": "HGH 191AA",
+      "strength": "15iu",
+      "sku": "",
+      "category": "Growth & Performance",
+      "quantity": 0,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "id": "hgh-191aa--15iu",
+      "updatedAt": "2026-11-30T14:24:00.738Z",
+      "internalOnly": false
+    },
+    "timestamp": "2026-11-30T14:24:00.738Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "c884ee71-44d4-4f6e-977d-9732db43b7dc",
     "itemId": "hgh-191aa--15iu",
     "label": "HGH 191AA 15iu",
