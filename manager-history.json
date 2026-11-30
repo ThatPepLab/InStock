@@ -1,5 +1,31 @@
 [
   {
+    "id": "ab421a12-eb88-427a-9d05-d0135e3bba0c",
+    "itemId": "hgh-191aa--36iu",
+    "label": "HGH 191AA 36iu",
+    "action": "remove",
+    "actionLabel": "Product removed",
+    "delta": 0,
+    "note": "Removed from active inventory and Retail",
+    "before": {
+      "product": "HGH 191AA",
+      "strength": "36iu",
+      "sku": "",
+      "category": "Growth & Performance",
+      "quantity": 0,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "id": "hgh-191aa--36iu",
+      "updatedAt": "2026-11-30T14:20:27.751Z",
+      "internalOnly": false
+    },
+    "after": null,
+    "timestamp": "2026-11-30T14:20:46.311Z",
+    "undoable": false,
+    "undone": false
+  },
+  {
     "id": "463f0848-cdc2-4a8c-b636-1812366e6e91",
     "itemId": "hgh-191aa--36iu",
     "label": "HGH 191AA 36iu",
@@ -34,7 +60,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:20:27.751Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -72,7 +98,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:20:21.781Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -110,7 +136,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:20:19.053Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -148,7 +174,7 @@
       "internalOnly": false
     },
     "timestamp": "2026-11-30T14:20:16.570Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -2061,7 +2087,7 @@
       "updatedAt": "2026-09-14T20:19:37.220Z"
     },
     "timestamp": "2026-09-14T20:19:37.220Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -2745,7 +2771,7 @@
       "updatedAt": "2026-09-09T17:31:27.945Z"
     },
     "timestamp": "2026-09-09T17:31:27.945Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -3248,7 +3274,7 @@
       "updatedAt": "2026-08-25T20:39:07.699Z"
     },
     "timestamp": "2026-08-25T20:39:07.699Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
