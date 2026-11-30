@@ -1,5 +1,43 @@
 [
   {
+    "id": "ab098c3c-8705-4e6c-a41d-f9d2cc4bab66",
+    "itemId": "pt-141--10mg",
+    "label": "PT-141 10mg",
+    "action": "save",
+    "actionLabel": "Product edited",
+    "delta": 0,
+    "note": "",
+    "before": {
+      "product": "PT-141",
+      "strength": "10mg",
+      "sku": "",
+      "category": "Sexual & Hormone",
+      "quantity": 0,
+      "moreOnWay": true,
+      "incomingQuantity": 10,
+      "expectedArrival": "2026-11-06",
+      "internalOnly": false,
+      "id": "pt-141--10mg",
+      "updatedAt": "2026-11-30T14:23:02.633Z"
+    },
+    "after": {
+      "id": "pt-141--10mg",
+      "product": "PT-141",
+      "strength": "10mg",
+      "sku": "",
+      "category": "Sexual & Hormone",
+      "quantity": 0,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "updatedAt": "2026-11-30T14:23:21.632Z"
+    },
+    "timestamp": "2026-11-30T14:23:21.632Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "dccf31b9-fbab-4363-ae09-32f378d2dd0c",
     "itemId": "pt-141--10mg",
     "label": "PT-141 10mg",
