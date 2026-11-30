@@ -1,5 +1,31 @@
 [
   {
+    "id": "a7071eaa-f701-4553-b932-208f9cd6c448",
+    "itemId": "glp-3rt--30mg",
+    "label": "GLP-3RT 30mg",
+    "action": "remove",
+    "actionLabel": "Product removed",
+    "delta": 0,
+    "note": "Removed from active inventory and Retail",
+    "before": {
+      "id": "glp-3rt--30mg",
+      "product": "GLP-3RT",
+      "strength": "30mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 0,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "updatedAt": "2026-11-30T14:24:14.402Z"
+    },
+    "after": null,
+    "timestamp": "2026-11-30T14:24:20.152Z",
+    "undoable": false,
+    "undone": false
+  },
+  {
     "id": "0b11f8a6-2309-444b-82c6-658ebf0ef1fc",
     "itemId": "glp-3rt--30mg",
     "label": "GLP-3RT 30mg",
@@ -34,7 +60,7 @@
       "updatedAt": "2026-11-30T14:24:14.402Z"
     },
     "timestamp": "2026-11-30T14:24:14.402Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
