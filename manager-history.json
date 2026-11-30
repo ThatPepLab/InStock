@@ -1,5 +1,43 @@
 [
   {
+    "id": "ecf186dc-3801-423a-babd-5f1f3c89e2cc",
+    "itemId": "hgh-191aa--36iu",
+    "label": "HGH 191AA 36iu",
+    "action": "adjust",
+    "actionLabel": "Sold",
+    "delta": -1,
+    "note": "Sold",
+    "before": {
+      "product": "HGH 191AA",
+      "strength": "36iu",
+      "sku": "",
+      "category": "Growth & Performance",
+      "quantity": 5,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "id": "hgh-191aa--36iu",
+      "updatedAt": "2026-09-14T20:19:37.220Z",
+      "internalOnly": false
+    },
+    "after": {
+      "product": "HGH 191AA",
+      "strength": "36iu",
+      "sku": "",
+      "category": "Growth & Performance",
+      "quantity": 4,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "id": "hgh-191aa--36iu",
+      "updatedAt": "2026-11-30T14:20:16.570Z",
+      "internalOnly": false
+    },
+    "timestamp": "2026-11-30T14:20:16.570Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "ad7fb978-c467-41cf-851f-124c15e39c55",
     "itemId": "glp-3rt--10mg",
     "label": "GLP-3RT 10mg",
