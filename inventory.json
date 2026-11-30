@@ -91,19 +91,6 @@
     "internalOnly": false
   },
   {
-    "id": "klow--80mg",
-    "product": "KLOW",
-    "strength": "80mg",
-    "sku": "",
-    "category": "Recovery & Repair",
-    "quantity": 0,
-    "moreOnWay": false,
-    "incomingQuantity": 0,
-    "expectedArrival": "",
-    "internalOnly": false,
-    "updatedAt": "2026-11-30T14:23:41.781Z"
-  },
-  {
     "product": "MOTS-C",
     "strength": "40mg",
     "quantity": 8,
