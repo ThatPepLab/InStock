@@ -1,5 +1,31 @@
 [
   {
+    "id": "65ff133f-f223-46ad-be3a-70b83d7349af",
+    "itemId": "tirzepatide--30mg",
+    "label": "Tirzepatide 30mg",
+    "action": "save",
+    "actionLabel": "Product added",
+    "delta": 0,
+    "note": "",
+    "before": null,
+    "after": {
+      "product": "Tirzepatide",
+      "strength": "30mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 0,
+      "moreOnWay": true,
+      "incomingQuantity": 10,
+      "expectedArrival": "2026-12-07",
+      "internalOnly": false,
+      "id": "tirzepatide--30mg",
+      "updatedAt": "2026-11-30T14:27:25.463Z"
+    },
+    "timestamp": "2026-11-30T14:27:25.463Z",
+    "undoable": false,
+    "undone": false
+  },
+  {
     "id": "7f6ed459-e9fb-4ff2-966c-9d909ff40fa9",
     "itemId": "tirzepatide--60mg",
     "label": "Tirzepatide 60mg",
