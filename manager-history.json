@@ -1,5 +1,43 @@
 [
   {
+    "id": "ad7fb978-c467-41cf-851f-124c15e39c55",
+    "itemId": "glp-3rt--10mg",
+    "label": "GLP-3RT 10mg",
+    "action": "adjust",
+    "actionLabel": "Restocked",
+    "delta": 15,
+    "note": "",
+    "before": {
+      "id": "glp-3rt--10mg",
+      "product": "GLP-3RT",
+      "strength": "10mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 41,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "updatedAt": "2026-10-23T21:42:13.985Z",
+      "internalOnly": false
+    },
+    "after": {
+      "id": "glp-3rt--10mg",
+      "product": "GLP-3RT",
+      "strength": "10mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 56,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "updatedAt": "2026-11-30T14:19:56.353Z",
+      "internalOnly": false
+    },
+    "timestamp": "2026-11-30T14:19:56.353Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "2b196aee-5d17-4a94-883b-0f88073bbd40",
     "itemId": "pt-141--10mg",
     "label": "PT-141 10mg",
