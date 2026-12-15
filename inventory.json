@@ -101,6 +101,28 @@
     "updatedAt": "2026-12-15T19:31:33.620Z"
   },
   {
+    "product": "PT-141",
+    "strength": "10mg",
+    "sku": "",
+    "category": "Sexual & Hormone",
+    "quantity": 10,
+    "moreOnWay": false,
+    "incomingQuantity": 0,
+    "expectedArrival": "",
+    "internalOnly": false,
+    "id": "pt-141--10mg",
+    "retailPrices": {
+      "one": 55,
+      "five": 206.25,
+      "ten": 275
+    },
+    "wholesalePrices": {
+      "five": 100,
+      "ten": 200
+    },
+    "updatedAt": "2026-12-15T19:32:24.867Z"
+  },
+  {
     "product": "SELANK",
     "strength": "10mg",
     "quantity": 8,
