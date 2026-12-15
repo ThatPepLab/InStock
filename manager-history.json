@@ -1,5 +1,36 @@
 [
   {
+    "id": "a7fdd4c2-0292-499d-845f-3a4e817f7060",
+    "itemId": "nad--1000mg",
+    "label": "NAD+ 1000mg",
+    "action": "save",
+    "actionLabel": "Product added",
+    "delta": 0,
+    "note": "",
+    "before": null,
+    "after": {
+      "product": "NAD+",
+      "strength": "1000mg",
+      "sku": "",
+      "category": "Energy & Metabolic",
+      "quantity": 0,
+      "moreOnWay": true,
+      "incomingQuantity": 10,
+      "expectedArrival": "2026-12-17",
+      "internalOnly": false,
+      "id": "nad--1000mg",
+      "retailPrices": {
+        "one": 65,
+        "five": 243.75,
+        "ten": 325
+      },
+      "updatedAt": "2026-12-15T16:33:38.025Z"
+    },
+    "timestamp": "2026-12-15T16:33:38.025Z",
+    "undoable": false,
+    "undone": false
+  },
+  {
     "id": "65ff133f-f223-46ad-be3a-70b83d7349af",
     "itemId": "tirzepatide--30mg",
     "label": "Tirzepatide 30mg",
