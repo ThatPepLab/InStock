@@ -65,6 +65,24 @@
     "internalOnly": false
   },
   {
+    "product": "NAD+",
+    "strength": "1000mg",
+    "sku": "",
+    "category": "Energy & Metabolic",
+    "quantity": 0,
+    "moreOnWay": true,
+    "incomingQuantity": 10,
+    "expectedArrival": "2026-12-17",
+    "internalOnly": false,
+    "id": "nad--1000mg",
+    "retailPrices": {
+      "one": 65,
+      "five": 243.75,
+      "ten": 325
+    },
+    "updatedAt": "2026-12-15T16:33:38.025Z"
+  },
+  {
     "product": "SELANK",
     "strength": "10mg",
     "quantity": 8,
