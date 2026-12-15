@@ -1,5 +1,36 @@
 [
   {
+    "id": "92db2912-c087-4bc1-9778-1760e7a64bfe",
+    "itemId": "glutathione--600mg",
+    "label": "Glutathione 600mg",
+    "action": "save",
+    "actionLabel": "Product added",
+    "delta": 0,
+    "note": "",
+    "before": null,
+    "after": {
+      "product": "Glutathione",
+      "strength": "600mg",
+      "sku": "",
+      "category": "Immune & Wellness",
+      "quantity": 0,
+      "moreOnWay": true,
+      "incomingQuantity": 20,
+      "expectedArrival": "2026-12-17",
+      "internalOnly": false,
+      "id": "glutathione--600mg",
+      "retailPrices": {
+        "one": 50,
+        "five": 187.5,
+        "ten": 250
+      },
+      "updatedAt": "2026-12-15T16:34:13.132Z"
+    },
+    "timestamp": "2026-12-15T16:34:13.132Z",
+    "undoable": false,
+    "undone": false
+  },
+  {
     "id": "a7fdd4c2-0292-499d-845f-3a4e817f7060",
     "itemId": "nad--1000mg",
     "label": "NAD+ 1000mg",
