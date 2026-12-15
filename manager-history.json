@@ -1,5 +1,53 @@
 [
   {
+    "id": "f903be17-a461-4c47-8cb2-cbb3abcf84b7",
+    "itemId": "glutathione--600mg",
+    "label": "Glutathione 600mg",
+    "action": "receive",
+    "actionLabel": "Shipment received",
+    "delta": 20,
+    "note": "Expected arrival was 2026-12-17",
+    "before": {
+      "product": "Glutathione",
+      "strength": "600mg",
+      "sku": "",
+      "category": "Immune & Wellness",
+      "quantity": 0,
+      "moreOnWay": true,
+      "incomingQuantity": 20,
+      "expectedArrival": "2026-12-17",
+      "internalOnly": false,
+      "id": "glutathione--600mg",
+      "retailPrices": {
+        "one": 50,
+        "five": 187.5,
+        "ten": 250
+      },
+      "updatedAt": "2026-12-15T16:34:13.132Z"
+    },
+    "after": {
+      "product": "Glutathione",
+      "strength": "600mg",
+      "sku": "",
+      "category": "Immune & Wellness",
+      "quantity": 20,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "id": "glutathione--600mg",
+      "retailPrices": {
+        "one": 50,
+        "five": 187.5,
+        "ten": 250
+      },
+      "updatedAt": "2026-12-15T19:31:25.664Z"
+    },
+    "timestamp": "2026-12-15T19:31:25.664Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "92db2912-c087-4bc1-9778-1760e7a64bfe",
     "itemId": "glutathione--600mg",
     "label": "Glutathione 600mg",
