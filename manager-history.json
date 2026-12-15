@@ -1,5 +1,53 @@
 [
   {
+    "id": "962c89f6-f5a5-4bbf-be37-fbe1fb46973b",
+    "itemId": "nad--1000mg",
+    "label": "NAD+ 1000mg",
+    "action": "receive",
+    "actionLabel": "Shipment received",
+    "delta": 10,
+    "note": "Expected arrival was 2026-12-17",
+    "before": {
+      "product": "NAD+",
+      "strength": "1000mg",
+      "sku": "",
+      "category": "Energy & Metabolic",
+      "quantity": 0,
+      "moreOnWay": true,
+      "incomingQuantity": 10,
+      "expectedArrival": "2026-12-17",
+      "internalOnly": false,
+      "id": "nad--1000mg",
+      "retailPrices": {
+        "one": 65,
+        "five": 243.75,
+        "ten": 325
+      },
+      "updatedAt": "2026-12-15T16:33:38.025Z"
+    },
+    "after": {
+      "product": "NAD+",
+      "strength": "1000mg",
+      "sku": "",
+      "category": "Energy & Metabolic",
+      "quantity": 10,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "id": "nad--1000mg",
+      "retailPrices": {
+        "one": 65,
+        "five": 243.75,
+        "ten": 325
+      },
+      "updatedAt": "2026-12-15T19:31:33.620Z"
+    },
+    "timestamp": "2026-12-15T19:31:33.620Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "f903be17-a461-4c47-8cb2-cbb3abcf84b7",
     "itemId": "glutathione--600mg",
     "label": "Glutathione 600mg",
