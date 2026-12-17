@@ -1,5 +1,53 @@
 [
   {
+    "id": "0b6b5d4c-ee30-4ce6-8676-bad0e2312d8e",
+    "itemId": "glutathione--600mg",
+    "label": "Glutathione 600mg",
+    "action": "adjust",
+    "actionLabel": "Sold",
+    "delta": -1,
+    "note": "Sold",
+    "before": {
+      "product": "Glutathione",
+      "strength": "600mg",
+      "sku": "",
+      "category": "Immune & Wellness",
+      "quantity": 20,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "id": "glutathione--600mg",
+      "retailPrices": {
+        "one": 50,
+        "five": 187.5,
+        "ten": 250
+      },
+      "updatedAt": "2026-12-15T19:31:25.664Z"
+    },
+    "after": {
+      "product": "Glutathione",
+      "strength": "600mg",
+      "sku": "",
+      "category": "Immune & Wellness",
+      "quantity": 19,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "id": "glutathione--600mg",
+      "retailPrices": {
+        "one": 50,
+        "five": 187.5,
+        "ten": 250
+      },
+      "updatedAt": "2026-12-17T01:15:25.380Z"
+    },
+    "timestamp": "2026-12-17T01:15:25.380Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "a46bbdeb-36a2-4097-b589-fd14b7739f90",
     "itemId": "glp-3rt--40mg",
     "label": "GLP-3RT 40mg",
