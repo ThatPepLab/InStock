@@ -18,7 +18,7 @@
     "strength": "70mg",
     "sku": "",
     "category": "Recovery & Repair",
-    "quantity": 5,
+    "quantity": 4,
     "moreOnWay": false,
     "incomingQuantity": 0,
     "expectedArrival": "",
@@ -32,7 +32,7 @@
       "five": 235,
       "ten": 465
     },
-    "updatedAt": "2026-12-15T19:32:45.441Z"
+    "updatedAt": "2026-12-17T01:12:35.873Z"
   },
   {
     "id": "glp-3rt--10mg",
