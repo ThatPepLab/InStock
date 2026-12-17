@@ -54,11 +54,20 @@
     "sku": "",
     "category": "Weight Loss",
     "quantity": 5,
-    "moreOnWay": false,
-    "incomingQuantity": 0,
-    "expectedArrival": "",
+    "moreOnWay": true,
+    "incomingQuantity": 50,
+    "expectedArrival": "2026-12-18",
     "internalOnly": false,
-    "updatedAt": "2026-11-30T14:24:33.644Z"
+    "retailPrices": {
+      "one": 45,
+      "three": 101.25,
+      "five": 112.5
+    },
+    "wholesalePrices": {
+      "five": 75,
+      "ten": 150
+    },
+    "updatedAt": "2026-12-17T01:13:53.665Z"
   },
   {
     "product": "Glutathione",
