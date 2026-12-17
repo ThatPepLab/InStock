@@ -237,6 +237,28 @@
   },
   {
     "product": "Tirzepatide",
+    "strength": "10mg",
+    "sku": "",
+    "category": "Weight Loss",
+    "quantity": 10,
+    "moreOnWay": false,
+    "incomingQuantity": 0,
+    "expectedArrival": "",
+    "internalOnly": false,
+    "id": "tirzepatide--10mg",
+    "retailPrices": {
+      "one": 45,
+      "three": 101.25,
+      "five": 112.5
+    },
+    "wholesalePrices": {
+      "five": 75,
+      "ten": 150
+    },
+    "updatedAt": "2026-12-17T01:17:56.028Z"
+  },
+  {
+    "product": "Tirzepatide",
     "strength": "30mg",
     "sku": "",
     "category": "Weight Loss",
