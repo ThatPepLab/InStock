@@ -1,5 +1,61 @@
 [
   {
+    "id": "998791b2-0bf6-416c-a9d9-9d57ef304e51",
+    "itemId": "pt-141--10mg",
+    "label": "PT-141 10mg",
+    "action": "adjust",
+    "actionLabel": "Sold",
+    "delta": -1,
+    "note": "Sold",
+    "before": {
+      "product": "PT-141",
+      "strength": "10mg",
+      "sku": "",
+      "category": "Sexual & Hormone",
+      "quantity": 10,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "id": "pt-141--10mg",
+      "retailPrices": {
+        "one": 55,
+        "five": 206.25,
+        "ten": 275
+      },
+      "wholesalePrices": {
+        "five": 100,
+        "ten": 200
+      },
+      "updatedAt": "2026-12-15T19:32:24.867Z"
+    },
+    "after": {
+      "product": "PT-141",
+      "strength": "10mg",
+      "sku": "",
+      "category": "Sexual & Hormone",
+      "quantity": 9,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "id": "pt-141--10mg",
+      "retailPrices": {
+        "one": 55,
+        "five": 206.25,
+        "ten": 275
+      },
+      "wholesalePrices": {
+        "five": 100,
+        "ten": 200
+      },
+      "updatedAt": "2026-12-17T01:15:38.315Z"
+    },
+    "timestamp": "2026-12-17T01:15:38.315Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "7955af78-bbe5-4789-a854-770d826cada6",
     "itemId": "nad--1000mg",
     "label": "NAD+ 1000mg",
