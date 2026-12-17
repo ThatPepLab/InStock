@@ -1,5 +1,40 @@
 [
   {
+    "id": "a46bbdeb-36a2-4097-b589-fd14b7739f90",
+    "itemId": "glp-3rt--40mg",
+    "label": "GLP-3RT 40mg",
+    "action": "save",
+    "actionLabel": "Product added",
+    "delta": 10,
+    "note": "",
+    "before": null,
+    "after": {
+      "product": "GLP-3RT",
+      "strength": "40mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 10,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "id": "glp-3rt--40mg",
+      "retailPrices": {
+        "one": 85,
+        "three": 191.25,
+        "five": 212.5
+      },
+      "wholesalePrices": {
+        "five": 200,
+        "ten": 400
+      },
+      "updatedAt": "2026-12-17T01:15:16.621Z"
+    },
+    "timestamp": "2026-12-17T01:15:16.621Z",
+    "undoable": false,
+    "undone": false
+  },
+  {
     "id": "c7a075ef-4727-41d3-b1ad-059a7a207311",
     "itemId": "glp-3rt--30mg",
     "label": "GLP-3RT 30mg",
