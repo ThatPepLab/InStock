@@ -1,5 +1,43 @@
 [
   {
+    "id": "20d1916b-ce99-4f3f-8e3a-d7acf481f8ba",
+    "itemId": "tirzepatide--60mg",
+    "label": "Tirzepatide 60mg",
+    "action": "adjust",
+    "actionLabel": "Sold",
+    "delta": -1,
+    "note": "Sold",
+    "before": {
+      "product": "Tirzepatide",
+      "strength": "60mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 8,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "id": "tirzepatide--60mg",
+      "updatedAt": "2026-12-17T01:16:04.686Z"
+    },
+    "after": {
+      "product": "Tirzepatide",
+      "strength": "60mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 7,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "id": "tirzepatide--60mg",
+      "updatedAt": "2026-12-17T01:16:07.540Z"
+    },
+    "timestamp": "2026-12-17T01:16:07.540Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "53dff779-14c8-4424-b62f-502b0350c5ca",
     "itemId": "tirzepatide--60mg",
     "label": "Tirzepatide 60mg",
