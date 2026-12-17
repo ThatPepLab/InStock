@@ -1,5 +1,61 @@
 [
   {
+    "id": "965ca510-56e5-43d0-8a3c-79a03c9bfdee",
+    "itemId": "glow--70mg",
+    "label": "GLOW 70mg",
+    "action": "adjust",
+    "actionLabel": "Sold",
+    "delta": -1,
+    "note": "Sold",
+    "before": {
+      "id": "glow--70mg",
+      "product": "GLOW",
+      "strength": "70mg",
+      "sku": "",
+      "category": "Recovery & Repair",
+      "quantity": 5,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "retailPrices": {
+        "one": 95,
+        "five": 356.25,
+        "ten": 475
+      },
+      "wholesalePrices": {
+        "five": 235,
+        "ten": 465
+      },
+      "updatedAt": "2026-12-15T19:32:45.441Z"
+    },
+    "after": {
+      "id": "glow--70mg",
+      "product": "GLOW",
+      "strength": "70mg",
+      "sku": "",
+      "category": "Recovery & Repair",
+      "quantity": 4,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "retailPrices": {
+        "one": 95,
+        "five": 356.25,
+        "ten": 475
+      },
+      "wholesalePrices": {
+        "five": 235,
+        "ten": 465
+      },
+      "updatedAt": "2026-12-17T01:12:35.873Z"
+    },
+    "timestamp": "2026-12-17T01:12:35.873Z",
+    "undoable": true,
+    "undone": false
+  },
+  {
     "id": "6ddf0a5a-69e7-4dca-a2e3-4534f6c75c61",
     "itemId": "glow--70mg",
     "label": "GLOW 70mg",
