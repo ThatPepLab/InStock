@@ -118,7 +118,7 @@
     "strength": "600mg",
     "sku": "",
     "category": "Immune & Wellness",
-    "quantity": 20,
+    "quantity": 19,
     "moreOnWay": false,
     "incomingQuantity": 0,
     "expectedArrival": "",
@@ -129,7 +129,7 @@
       "five": 187.5,
       "ten": 250
     },
-    "updatedAt": "2026-12-15T19:31:25.664Z"
+    "updatedAt": "2026-12-17T01:15:25.380Z"
   },
   {
     "product": "MOTS-C",
