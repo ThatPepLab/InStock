@@ -1,5 +1,31 @@
 [
   {
+    "id": "02b67558-420b-4521-b38e-5b31d72f2d1b",
+    "itemId": "tirzepatide--60mg",
+    "label": "Tirzepatide 60mg",
+    "action": "remove",
+    "actionLabel": "Product removed",
+    "delta": 0,
+    "note": "Removed from active inventory and Retail",
+    "before": {
+      "product": "Tirzepatide",
+      "strength": "60mg",
+      "sku": "",
+      "category": "Weight Loss",
+      "quantity": 0,
+      "moreOnWay": false,
+      "incomingQuantity": 0,
+      "expectedArrival": "",
+      "internalOnly": false,
+      "id": "tirzepatide--60mg",
+      "updatedAt": "2026-12-17T01:16:29.601Z"
+    },
+    "after": null,
+    "timestamp": "2026-12-17T01:16:38.096Z",
+    "undoable": false,
+    "undone": false
+  },
+  {
     "id": "9fbb5fe0-afc1-46f9-9a10-3d9a761bfdd3",
     "itemId": "tirzepatide--60mg",
     "label": "Tirzepatide 60mg",
@@ -34,7 +60,7 @@
       "updatedAt": "2026-12-17T01:16:29.601Z"
     },
     "timestamp": "2026-12-17T01:16:29.601Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -72,7 +98,7 @@
       "updatedAt": "2026-12-17T01:16:27.118Z"
     },
     "timestamp": "2026-12-17T01:16:27.118Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -110,7 +136,7 @@
       "updatedAt": "2026-12-17T01:16:24.115Z"
     },
     "timestamp": "2026-12-17T01:16:24.115Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -148,7 +174,7 @@
       "updatedAt": "2026-12-17T01:16:21.597Z"
     },
     "timestamp": "2026-12-17T01:16:21.597Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -186,7 +212,7 @@
       "updatedAt": "2026-12-17T01:16:19.215Z"
     },
     "timestamp": "2026-12-17T01:16:19.215Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -224,7 +250,7 @@
       "updatedAt": "2026-12-17T01:16:13.275Z"
     },
     "timestamp": "2026-12-17T01:16:13.275Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -262,7 +288,7 @@
       "updatedAt": "2026-12-17T01:16:10.234Z"
     },
     "timestamp": "2026-12-17T01:16:10.234Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -300,7 +326,7 @@
       "updatedAt": "2026-12-17T01:16:07.540Z"
     },
     "timestamp": "2026-12-17T01:16:07.540Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -338,7 +364,7 @@
       "updatedAt": "2026-12-17T01:16:04.686Z"
     },
     "timestamp": "2026-12-17T01:16:04.686Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
@@ -376,7 +402,7 @@
       "updatedAt": "2026-12-17T01:16:01.669Z"
     },
     "timestamp": "2026-12-17T01:16:01.669Z",
-    "undoable": true,
+    "undoable": false,
     "undone": false
   },
   {
