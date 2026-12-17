@@ -249,19 +249,6 @@
     "updatedAt": "2026-12-17T01:15:56.829Z"
   },
   {
-    "product": "Tirzepatide",
-    "strength": "60mg",
-    "sku": "",
-    "category": "Weight Loss",
-    "quantity": 0,
-    "moreOnWay": false,
-    "incomingQuantity": 0,
-    "expectedArrival": "",
-    "internalOnly": false,
-    "id": "tirzepatide--60mg",
-    "updatedAt": "2026-12-17T01:16:29.601Z"
-  },
-  {
     "product": "Wolverine",
     "strength": "10mg",
     "sku": "",
